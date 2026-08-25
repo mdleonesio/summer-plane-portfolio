@@ -1,22 +1,20 @@
 # Generation 3 firmware — Summer 2026
 
-The current aircraft used separate Arduino sketch folders for sensor checks, steering work, takeoff development, logging, and the integrated autonomous program.
+These are the original Arduino development snapshots for the current hybrid aircraft. Each folder is a self-contained Arduino sketch and keeps its matching `.ino` and `.h` files together.
 
-| Folder | Intended role |
-|---|---|
-| [AirspeedAdded](AirspeedAdded) | Airspeed sensor added to the aircraft code |
-| [AirspeedElevatorTest](AirspeedElevatorTest) | Airspeed-based elevator testing |
-| [AutonomousPlane](AutonomousPlane) | Integrated autonomous-aircraft program |
-| [FlightLoggerAutoSteer](FlightLoggerAutoSteer) | Flight logging with automatic steering |
-| [GroundSteeringTest](GroundSteeringTest) | Nosewheel/ground-steering tests |
-| [SteeringConstants](SteeringConstants) | Steering-gain or constant testing |
-| [TakeoffTest](TakeoffTest) | Takeoff state and control testing |
-| [TrueAirspeedTest](TrueAirspeedTest) | Airspeed-sensor validation |
+| Snapshot | Date in supplied files | Purpose |
+|---|---|---|
+| [AutonomousPlane](AutonomousPlane) | May 26, 2026 | Integrated timed mission state machine |
+| [GroundSteeringTest](GroundSteeringTest) | May 30, 2026 | Ground yaw-hold and steering-range tuning |
+| [FlightLoggerAutoSteer](FlightLoggerAutoSteer) | May 30, 2026 | Manual flight controls with automatic yaw steering and SD logging |
+| [AirspeedAdded](AirspeedAdded) | June 1, 2026 | Added filtered pitot/airspeed measurement to the logger |
+| [TrueAirspeedTest](TrueAirspeedTest) | June 2, 2026 | Early airspeed-based elevator and auto-steering test |
+| [AirspeedElevatorTest](AirspeedElevatorTest) | June 2, 2026 | Refined airspeed/elevator test snapshot |
+| [TakeoffTest](TakeoffTest) | June 4, 2026 | Staged takeoff assist with yaw/roll control and abort logic |
+| [SteeringConstants](SteeringConstants) | June 24, 2026 | Field tuning of yaw gains with a yaw-error throttle cut |
 
-These descriptions are based on the folder names and can be corrected after the code is added.
+The dates above come from the supplied ZIP and provide an approximate development sequence. The empty `New folder` from the ZIP was not added.
 
-## Easiest way to provide the code
+## Important
 
-Zip the parent folder shown in your screenshot and upload that ZIP here. Keep each Arduino folder and all of its original `.ino` and `.h` files together. You do **not** need to copy and paste every file into chat.
-
-The unidentified folder named `New folder` is intentionally not included. Add it only after its purpose is known.
+The files are preserved as project history, not presented as flight-ready software. The repository does not currently include automated Arduino compilation, and the code was not altered during import.
