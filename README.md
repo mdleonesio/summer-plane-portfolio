@@ -73,11 +73,11 @@ See [Testing and results](docs/testing-and-results.md) for the test-by-test summ
 | Path | Contents |
 |---|---|
 | [docs](docs) | Development history and test documentation for all three generations |
-| [firmware](firmware) | Original Generation 1 Teensy/Arduino flight-control firmware |
+| [firmware](firmware) | Generation 1 flight-control firmware and Generation 3 test-program folders |
 | [data](data) | Original Generation 1 sample telemetry |
-| [media](media) | Original Generation 1 aircraft, avionics, CAD, and wiring images |
+| [media](media) | Generation 1 images plus organized photo drop-zones for Generations 2 and 3 |
 
-The winter prototype and current-generation photos, CAD, firmware, and telemetry will be added as those assets are reviewed and organized. Existing Generation 1 files have been preserved during the initial portfolio restructure.
+Winter and current-generation photo folders are ready for actual build and test photos. Generation 3 firmware folders are also staged for the original Arduino test programs. CAD and additional telemetry can be organized later. Existing Generation 1 files remain preserved.
 
 ## Current development priorities
 
