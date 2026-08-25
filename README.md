@@ -1,118 +1,96 @@
-# Autonomous RC Airplane — Scratch-Built (Solo)
+# Autopilot RC Plane Development
 
-**Summary:** I designed and built an autonomous RC airplane from scratch, airframe, avionics, and control code, through bench/taxi tests and a few short flights, got basic stabilization working.
+Three generations of scratch-built RC aircraft used to learn airframe design, additive manufacturing, embedded electronics, flight controls, telemetry, and data-driven testing.
 
-**Goal** — Build a reusable RC platform/system for autonomy.
+![First-generation aircraft](media/airframe_topdown_covered.jpg)
 
-**Approach** — Simple foamboard airframe with onboard control logic and SD-card logging. Signal flow: IMU + RC receiver → control laws on the microcontroller → mixer/override → servos/ESC. Tested and iterated using software-in-the-loop (SITL) and hardware-in-the-loop (HIL).
+## Project overview
 
-**Results** — Achieved liftoff and short controlled segments, validated the stabilization code, and created a platform for tuning and future iterations.
+I began this project in Summer 2025 with no previous experience building RC airplanes, integrating flight electronics, or writing autopilot software. The original goal was ambitious: design and build an aircraft that could eventually take off and fly autonomously.
 
-**What’s next** — Integrate airspeed sensing, add waypoint navigation, refine gains/control laws, and keep polishing the system.
+The project has since developed through three aircraft generations. Each generation focused on a different engineering constraint:
 
-## Quick Facts
+- Generation 1 established the complete airframe, avionics, state-machine, stabilization, and logging concept.
+- Generation 2 explored how much of the aircraft could be 3D printed and exposed the weight cost of that approach.
+- Generation 3 combines lightweight conventional construction with printed mounts, airspeed sensing, modular firmware, and instrumented takeoff testing.
 
-| Area | Summary |
+The aircraft has achieved liftoff, but it has not yet completed sustained controlled autonomous flight. The current development problem is maintaining directional and lateral stability as the aircraft transitions from ground steering to airborne control.
+
+## Development timeline
+
+| Generation | Dates | Primary objective | Main result | Details |
+|---|---|---|---|---|
+| 1 — Scratch-built baseline | May–August 2025 | Learn RC aircraft, avionics, embedded control, and autonomy from the ground up | Achieved liftoff and exercised stabilization logic, but excessive weight, aft CG, and construction limitations prevented sustained flight | [Generation 1](docs/generation-1-summer-2025.md) |
+| 2 — 3D-printing experiment | Winter 2025–2026 | Learn design for additive manufacturing and determine whether a mostly printed airframe was practical | Completed a heavily printed prototype and learned the CAD-to-print workflow; the aircraft was too heavy and was not flight-tested | [Generation 2](docs/generation-2-winter-2025-2026.md) |
+| 3 — Hybrid test platform | Summer 2026–present | Apply the earlier lessons to a lighter, better-instrumented aircraft | Reached takeoff speed and briefly lifted off; telemetry isolated the ground-to-air stability problem | [Generation 3](docs/generation-3-summer-2026.md) |
+
+## Engineering progression
+
+| Area | Generation 1 | Generation 2 | Generation 3 |
+|---|---|---|---|
+| Manufacturing | Hand-cut foamboard and basswood | Heavily 3D-printed structure | Lightweight airframe with printed mounts and nose-gear parts |
+| Airframe challenge | Weight, aft CG, landing-gear mounting, build repeatability | Printed structure was too heavy | Cleaner construction, revised dimensions, and documented component placement |
+| Sensing | BNO055 IMU | Manufacturing-focused prototype | IMU plus pitot/airspeed sensor |
+| Firmware | Single Arduino file with a mission state machine | No flight-control test program | Modular multi-file firmware with dedicated test modes |
+| Takeoff logic | Time-based throttle and elevator ramps | Not flight-tested | Runway-heading hold and airspeed-based elevator scheduling |
+| Test maturity | Bench, SITL/HIL, taxi, and short flight attempts | Fit and manufacturing evaluation | Detailed telemetry, repeated taxi/takeoff tests, and controller tuning |
+
+## Current aircraft
+
+| Parameter | Current value |
+|---|---:|
+| Weight | Approximately 2.2 lb |
+| Wingspan | Approximately 40 in |
+| Wing chord | Approximately 8.5 in |
+| Wing area | Approximately 340 in² |
+| Estimated stall speed | Approximately 22–23 mph |
+| Practical rotation region | Approximately 27–30 mph |
+| Tested full elevator-schedule speed | 28 mph |
+
+The current platform retains the Teensy, IMU, RC receiver, servo, ESC, and SD-card architecture developed during Generation 1. It adds airspeed sensing, steerable nosewheel control, runway-heading capture, airspeed-scheduled rotation, more detailed telemetry, and a more maintainable firmware layout.
+
+## System architecture
+
+The onboard signal path is:
+
+1. The RC receiver supplies pilot commands, mode switches, and manual override.
+2. The IMU and airspeed sensor measure aircraft state.
+3. The Teensy runs the active test or control mode.
+4. Control laws generate bounded servo and throttle commands.
+5. The mixer sends commands to the elevator, aileron, rudder, nosewheel, and ESC.
+6. The logger records sensor data, controller state, errors, gains, and actuator outputs to the SD card.
+
+## Current test result
+
+Five recent takeoff/taxi tests confirmed that the airspeed-based elevator schedule behaves as intended. The later tests reached approximately 28–35 mph and commanded the full rotation offset. The final test produced a brief liftoff followed by a rapid yaw-and-roll departure and crash.
+
+The data indicates that elevator scheduling is not the primary limitation. The next control problem is coordinating nosewheel, rudder, aileron, and pitch control while wheel loading decreases and aerodynamic control becomes dominant.
+
+See [Testing and results](docs/testing-and-results.md) for the test-by-test summary.
+
+## Repository contents
+
+| Path | Contents |
 |---|---|
-| Timeframe | May–Aug 2025 • Solo |
-| Airframe | Foamboard + basswood; tricycle gear; ~30″ fuselage, ~40″ wingspan |
-| Objective | Stabilized flight testbed for future autonomy |
-| Control Architecture | IMU + RC receiver → control laws (PD/PID + state machine) → mixer/override → servos/ESC |
-| Data | On-board logging (attitude + rates); MATLAB/Simulink SITL checks |
-| Test Flow | Bench → Taxi → Flight; liftoff + short controlled segments |
-| Toolchain | Excel, SolidWorks, XFLR5, MATLAB/Simulink, Arduino IDE/C++ |
+| [docs](docs) | Development history and test documentation for all three generations |
+| [firmware](firmware) | Original Generation 1 Teensy/Arduino flight-control firmware |
+| [data](data) | Original Generation 1 sample telemetry |
+| [media](media) | Original Generation 1 aircraft, avionics, CAD, and wiring images |
 
-## Media
+The winter prototype and current-generation photos, CAD, firmware, and telemetry will be added as those assets are reviewed and organized. Existing Generation 1 files have been preserved during the initial portfolio restructure.
 
-<img src="media/airframe_front.jpg" alt="Assembled airframe front view" width="700">
-<img src="media/airframe_topdown_covered.jpg" alt="Top-down with wing installed" width="700">
+## Current development priorities
 
-**Airframe:** Front and top-down views showing basic sizing, control surfaces, and tricycle-gear placement near the CG.
+- Rebuild the aircraft with cleaner, repeatable airframe construction.
+- Document component dimensions, mass, orientation, and local center of gravity.
+- Use softer takeoff yaw gains of YawKp = 25 and YawKd = 3 as the next baseline.
+- Add aileron stabilization to hold the wings level through rotation.
+- Blend nosewheel and aerodynamic rudder authority during the ground-to-air transition.
+- Evaluate pitch-target control after rotation instead of relying only on a fixed elevator offset.
+- Improve airspeed validity checking and resistance to vibration-induced pressure noise.
+- Continue staged, telemetry-driven testing before attempting another full takeoff.
 
-<img src="media/airframe_topdown.jpg" alt="Top-down layout of fuselage and avionics bay" width="700">
+## Tools and technologies
 
-**Layout:** Battery/ESC up front with a removable avionics tray mid-bay for quick iteration.
-
-<img src="media/avionics_close.jpg" alt="Avionics shelf close-up" width="700">
-
-**Avionics:** Microcontroller + IMU wiring paths; RC override and on-board logging.
-
-<img src="media/cad_isometric.png" alt="Representative CAD isometric" width="700">
-
-**CAD:** Representative model used for sizing/mounts; the final build iterated from this geometry.
-
-
-## Architecture
-
-```mermaid
-flowchart LR
-  subgraph Onboard System
-    IMU["IMU<br/>(attitude & rates)"]
-    RC["RC Receiver<br/>(sticks, switches, knobs)"]
-    Control["Control Laws<br/>(PD/PID + State Machine)"]
-    Mixer["Command Mixer<br/>(override + trims + limits)"]
-    Servos["Servos<br/>(elevator / rudder / aileron)"]
-    ESC["ESC / Throttle"]
-    Logger["Logger"]
-    SD["SD Card"]
-    Health["Arming & Failsafe"]
-  end
-
-  IMU -->|sensor data| Control
-  RC -->|channels| Health
-  Health --> Control
-  Control --> Mixer
-  RC -->|override| Mixer
-  Mixer --> Servos
-  Mixer --> ESC
-
-  %% Logging
-  IMU --> Logger
-  Control --> Logger
-  Logger --> SD
-
-  %% Offboard sources (dashed)
-  Sim["MATLAB/Simulink & XFLR5"] -. "models/params" .-> Control
-  Tuning["Ground Tuning<br/>(knobs/switches)"] --> RC
-```
-**Behavior notes**
-- **Arming / Failsafe:** arms only after a short delay with throttle low and a good radio link; any disarm or radio loss cuts the throttle.
-- **State machine:** modes are switch-driven (easy to drop back to MANUAL). Typical flow: IDLE → throttle ramp → elevator ramp → climb → cruise.
-- **Override & Mixer:** in MANUAL, RC goes straight through. In some AUTO modes I blend manual input with the autopilot command and enforce trims/limits before sending PWM to the servos/ESC.
-
-## Data Table Sample
-Logging is implemented. See `data/sample.csv` for a short capture during **THROTTLE_RAMP**.  
-Columns: `Time_ms, Phase, Pitch (deg), PitchRate (deg/s), Elevator cmd, Yaw (deg), YawRate (deg/s), Rudder cmd, Throttle (µs)`.
-
-## Wiring Overview
-<img src="media/wiring_overview.png" alt="Teensy 4.1 + BNO055 + iBUS + servos/ESC wiring" width="900">
-
-**Power rails:** ESC BEC provides **+5V_BEC** to the receiver, servos, and Teensy VIN; the IMU is powered from the Teensy **3.3 V** rail. All grounds common.
-
-**Signals:** `PWM_EL → pin 6`, `PWM_AIL → 7`, `PWM_RUD → 8`, `PWM_TH → 9`, `SDA/SCL → 18/19`, `iBUS → RX1`.
-
-**Safety notes:** Avoid powering system from usb and battery at the same time
-
-| Function            | Teensy pin | Connector pin      | Net      |
-|---|---:|---|---|
-| Elevator signal     | 6          | SERVO_ELEVATOR.1   | PWM_EL   |
-| Aileron signal      | 7          | SERVO_AILERON.1    | PWM_AIL  |
-| Rudder signal       | 8          | SERVO_RUDDER.1     | PWM_RUD  |
-| ESC throttle signal | 9          | ESC_THROTTLE.1     | PWM_TH   |
-| Receiver iBUS → RX1 | 0 (RX1)    | RECEIVER.1         | RX1      |
-| I²C SDA / SCL       | 18 / 19    | BNO055 SDA / SCL    | SDA/SCL  |
-| Power rails         | VIN / 3.3V  | +5V_BEC / 3.3V     | +5V_BEC / 3.3V |
-
-
-## Code
-All firmware lives in **/firmware**. It’s Arduino C++ for a Teensy 4.1 with a BNO055 IMU and iBus RC.  
-Build notes and library list are in `/firmware/README.md`.
-
-
-## What’s Next
-- Add airspeed sensing (Pitot or inferred) and tune gains/gain scheduling.
-- Logging polish (file rotation, timestamps, selected signals) and simple plotting notebook.
-- Learning how to implement 3D printed components.
-- Hardware: gear alignment, motor-mount reinforcement, cleaner wire routing.
-- New airframe with different goal.
+SolidWorks, XFLR5, MATLAB/Simulink, Excel, Arduino IDE/C++, Teensy 4.1, Adafruit BNO055, FlySky iBus RC, SD-card logging, foamboard/basswood construction, and FDM 3D printing.
 
