@@ -2,7 +2,7 @@
 
 Three generations of scratch-built RC aircraft used to learn airframe design, additive manufacturing, embedded electronics, flight controls, telemetry, and data-driven testing.
 
-![First-generation aircraft](media/airframe_topdown_covered.jpg)
+![Current hybrid autopilot aircraft](media/generation-3-summer-2026/10-complete-aircraft-three-quarter.jpg)
 
 ## Project overview
 
@@ -73,11 +73,11 @@ See [Testing and results](docs/testing-and-results.md) for the test-by-test summ
 | Path | Contents |
 |---|---|
 | [docs](docs) | Development history and test documentation for all three generations |
-| [firmware](firmware) | Generation 1 flight-control firmware and Generation 3 test-program folders |
+| [firmware](firmware) | Generation 1 flight-control firmware and eight Generation 3 development sketches |
 | [data](data) | Original Generation 1 sample telemetry |
-| [media](media) | Generation 1 images plus organized photo drop-zones for Generations 2 and 3 |
+| [media](media) | Curated build and aircraft photo galleries for all three generations |
 
-Winter and current-generation photo folders are ready for actual build and test photos. Generation 3 firmware folders are also staged for the original Arduino test programs. CAD and additional telemetry can be organized later. Existing Generation 1 files remain preserved.
+The repository now includes curated photographs from all three aircraft generations and the original Generation 3 Arduino development snapshots. CAD and additional telemetry can be organized later. Existing Generation 1 files remain preserved.
 
 ## Current development priorities
 
@@ -93,4 +93,3 @@ Winter and current-generation photo folders are ready for actual build and test 
 ## Tools and technologies
 
 SolidWorks, XFLR5, MATLAB/Simulink, Excel, Arduino IDE/C++, Teensy 4.1, Adafruit BNO055, FlySky iBus RC, SD-card logging, foamboard/basswood construction, and FDM 3D printing.
-

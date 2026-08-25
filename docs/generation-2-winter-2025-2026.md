@@ -2,6 +2,8 @@
 
 ## Winter 2025–2026
 
+![Winter 3D-printing prototype](../media/generation-2-winter-2025-2026/01-complete-aircraft-three-quarter.jpg)
+
 ## Purpose
 
 After Generation 1, I obtained a 3D printer and used the winter to explore a new manufacturing question:
@@ -39,13 +41,6 @@ Generation 2 established the hybrid manufacturing strategy used in Generation 3:
 - Evaluate mass before committing to a manufacturing method.
 - Treat printability and flight suitability as separate design requirements.
 
-## Assets to add
+## Project photographs
 
-The winter photographs and SolidWorks models have not yet been added to this repository. They will be organized here as the original files are reviewed. Useful additions will include:
-
-- Full-aircraft photographs.
-- Representative printed components.
-- SolidWorks screenshots.
-- A mass comparison with the first and third aircraft.
-- Notes about the part-design and assembly lessons.
-
+The [Generation 2 photo gallery](../media/generation-2-winter-2025-2026) documents the completed prototype, printed tail and fuselage construction, landing gear, and internal electronics layout. SolidWorks files and a formal mass comparison can be added later.

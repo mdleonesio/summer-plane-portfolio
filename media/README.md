@@ -1,10 +1,9 @@
-# Project photos
+# Project photo galleries
 
-The image files already in this directory document **Generation 1 — Summer 2025**.
+These galleries contain a curated selection from 136 original project photographs. The selections emphasize engineering progression, construction decisions, electronics integration, and the completed aircraft rather than every similar angle.
 
-Use these folders for the later aircraft:
-
+- [Generation 1 — Summer 2025](generation-1-summer-2025)
 - [Generation 2 — Winter 2025–2026](generation-2-winter-2025-2026)
 - [Generation 3 — Summer 2026](generation-3-summer-2026)
 
-Each folder contains a short checklist and suggested filenames. Add only the real build, aircraft, and test photos for now. CAD screenshots can be organized later.
+The older images retained at the top level of this directory support the original README, CAD, and wiring documentation. CAD screenshots will be reorganized separately later.

@@ -2,6 +2,8 @@
 
 ## May–August 2025
 
+![First-generation scratch-built aircraft](../media/generation-1-summer-2025/05-complete-aircraft-front.jpg)
+
 ## Background and goal
 
 After not securing an internship for the summer, I chose to build a substantial personal engineering project. I had no previous experience with RC aircraft, embedded electronics, flight-control programming, or autonomous systems.
@@ -135,6 +137,7 @@ The main lesson was that sophisticated control software could not compensate for
 
 ## Repository evidence
 
+- [Curated Generation 1 photo gallery](../media/generation-1-summer-2025)
 - [Original firmware](../firmware/src/main.ino)
 - [Firmware setup and channel map](../firmware/README.md)
 - [Sample telemetry](../data/sample.csv)
@@ -144,4 +147,3 @@ The main lesson was that sophisticated control software could not compensate for
 - [Avionics installation](../media/avionics_close.jpg)
 - [SolidWorks model](../media/cad_isometric.png)
 - [Wiring overview](../media/wiring_overview.png)
-

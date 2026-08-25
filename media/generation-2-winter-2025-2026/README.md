@@ -1,21 +1,22 @@
-# Generation 2 photos — Winter 2025–2026
+# Generation 2 photographs — Winter 2025–2026
 
-This was the 3D-printing experiment. The goal of the photos is to show the finished prototype and what was learned about printed construction.
+This gallery documents the 3D-printing experiment. The completed prototype demonstrated the CAD-to-print workflow, but the amount of printed structure made the aircraft too heavy to justify flight testing.
 
-## Minimum set
+| Complete prototype | Front view |
+|---|---|
+| ![Complete winter prototype](01-complete-aircraft-three-quarter.jpg) | ![Winter prototype from the front](02-complete-aircraft-front.jpg) |
+| Completed heavily printed prototype. | Propulsion, landing gear, wing attachment, and overall proportions. |
 
-Add the best version of each photo you have:
+| Top view | Side detail |
+|---|---|
+| ![Winter prototype from above](03-complete-aircraft-top.jpg) | ![Winter prototype side detail](04-complete-aircraft-side.jpg) |
+| Overall planform and tail arrangement. | Printed fuselage panels and landing-gear interfaces. |
 
-- `01-complete-aircraft.jpg` — entire aircraft from a front three-quarter angle
-- `02-top-view.jpg` — complete aircraft viewed from above
-- `03-side-view.jpg` — complete aircraft from the side
-- `04-printed-construction-closeup.jpg` — close view that clearly shows the 3D-printed structure
+| Printed tail | Internal layout |
+|---|---|
+| ![Printed tail assembly](05-printed-tail-assembly.jpg) | ![Open fuselage and electronics](06-open-fuselage-electronics.jpg) |
+| Bolted printed tail and control-surface construction. | Open fuselage showing receiver, servo, wiring, and internal structure. |
 
-## Add if available
+![Printed fuselage construction](07-printed-fuselage-construction.jpg)
 
-- `05-assembly-in-progress.jpg` — parts during assembly
-- `06-electronics-or-internal-layout.jpg` — inside the fuselage
-- `07-scale-or-weight.jpg` — aircraft on a scale or another photo that helps explain the weight problem
-- `08-print-failure-or-redesign.jpg` — a useful failed print, broken part, or revised component
-
-Four strong photos are enough. Do not upload every similar angle.
+Close view of the printed fuselage sections and structural interfaces.

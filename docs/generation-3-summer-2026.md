@@ -2,6 +2,8 @@
 
 ## Summer 2026–present
 
+![Current hybrid autopilot aircraft](../media/generation-3-summer-2026/10-complete-aircraft-three-quarter.jpg)
+
 ## Design direction
 
 Generation 3 applies the construction lessons from both earlier airplanes:
@@ -116,5 +118,4 @@ The next airframe will retain the proven electronics while improving build quali
 - Wiring or connector information.
 - SolidWorks screenshot or photograph.
 
-The current-generation photos, modular firmware, complete telemetry logs, CAD, and component documentation will be added after they are organized and reviewed.
-
+The [Generation 3 photo gallery](../media/generation-3-summer-2026) documents the airframe, pitot/airspeed assembly, electronics bay, control linkages, landing gear, and component layout. The original [Generation 3 firmware snapshots](../firmware/generation-3) are also preserved in development order. Complete telemetry logs, CAD, and component documentation can be added later.

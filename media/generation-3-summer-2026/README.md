@@ -1,23 +1,32 @@
-# Generation 3 photos — Summer 2026
+# Generation 3 photographs — Summer 2026
 
-These photos should show the current hybrid aircraft, the new hardware, and the testing process.
+This gallery shows the hybrid design strategy: lightweight foamboard for large airframe surfaces and 3D printing for mounts, alignment features, electronics integration, and the steerable nose gear.
 
-## Minimum set
+| Wing construction | Printed pitot mount |
+|---|---|
+| ![Foamboard wing construction](01-wing-construction.jpg) | ![Printed pitot-tube mount](02-printed-pitot-mount.jpg) |
+| Internal wing ribs before the skin was closed. | Printed mount used to position the pitot tubes. |
 
-- `01-complete-aircraft.jpg` — entire aircraft from a front three-quarter angle
-- `02-top-view.jpg` — complete aircraft viewed from above
-- `03-side-view.jpg` — complete aircraft from the side
-- `04-electronics-bay.jpg` — Teensy, receiver, IMU, SD card, wiring, and battery layout
-- `05-airspeed-sensor.jpg` — pitot tube and airspeed-sensor installation
-- `06-nose-gear-steering.jpg` — steerable nose gear and its printed mounting parts
+| Airspeed assembly | Front view |
+|---|---|
+| ![Airspeed sensor and pitot assembly](03-airspeed-sensor-assembly.jpg) | ![Current aircraft from the front](04-complete-aircraft-front.jpg) |
+| Differential-pressure sensor integrated into the printed pitot assembly. | Completed current aircraft with tricycle landing gear. |
 
-## Testing and progress
+| Electronics bay | Aileron linkage |
+|---|---|
+| ![Current electronics bay](05-electronics-bay.jpg) | ![Aileron servo and linkage](06-aileron-servo-linkage.jpg) |
+| Teensy, BNO055, receiver, battery, wiring, and printed mounting features. | Wing servo installation and aileron pushrod. |
 
-Add the clearest examples you have:
+| Component layout | Landing-gear underside |
+|---|---|
+| ![Aircraft components before final assembly](07-component-layout.jpg) | ![Landing gear viewed from below](08-landing-gear-underside.jpg) |
+| Airframe pieces, electronics, propulsion, servos, and landing-gear hardware before final integration. | Main gear, steerable nosewheel, motor, and underside linkages. |
 
-- `07-runway-test-setup.jpg` — aircraft at the test location before a run
-- `08-taxi-or-takeoff.jpg` — taxi, high-speed run, or liftoff
-- `09-post-test-damage.jpg` — damage from the final takeoff test, if it helps tell the engineering story
-- `10-current-rebuild.jpg` — the current rebuild or improved airframe
+| Top view | Three-quarter view |
+|---|---|
+| ![Current aircraft from above](09-complete-aircraft-top.jpg) | ![Current aircraft three-quarter view](10-complete-aircraft-three-quarter.jpg) |
+| Overall planform and component arrangement. | Best overall view of the completed hybrid aircraft. |
 
-Start with six to ten photos total. We can rename and place them for you after you upload them.
+![Current aircraft side view](11-complete-aircraft-side.jpg)
+
+Side profile showing the revised fuselage, wing placement, tricycle gear, control linkages, and propulsion system.
