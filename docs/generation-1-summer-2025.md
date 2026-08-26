@@ -1,4 +1,4 @@
-# Generation 1 — Scratch-Built Baseline
+# Scratch-Built Baseline
 
 ## May–August 2025
 
