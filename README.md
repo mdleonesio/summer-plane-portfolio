@@ -1,95 +1,108 @@
 # Autonomous RC Aircraft
 
-Three generations of scratch-built RC aircraft used to learn airframe design, additive manufacturing, embedded electronics, flight controls, telemetry, and data-driven testing.
+An ongoing personal RC plane project that I started to learn aircraft design, electronics, autopilot code, 3D printing, and flight testing.
 
-![Current hybrid autopilot aircraft](media/generation-3-summer-2026/10-complete-aircraft-three-quarter.jpg)
+![Summer 2026 test plane](media/generation-3-summer-2026/10-complete-aircraft-three-quarter.jpg)
 
 ## Project overview
 
-I began this project in Summer 2025 with no previous experience building RC airplanes, integrating flight electronics, or writing autopilot software. The original goal was ambitious: design and build an aircraft that could eventually take off and fly autonomously.
+I started this project in Summer 2025 after I did not get an internship and wanted to spend the summer working on something of my own. I had no experience with RC planes, flight electronics, or autopilot code. The goal was to eventually build a plane that could take off and fly on its own, although I had no idea how I was going to do that when I started.
 
-The project has since developed through three aircraft generations. Each generation focused on a different engineering constraint:
+The project has continued through several different builds:
 
-- Generation 1 established the complete airframe, avionics, state-machine, stabilization, and logging concept.
-- Generation 2 explored how much of the aircraft could be 3D printed and exposed the weight cost of that approach.
-- Generation 3 combines lightweight conventional construction with printed mounts, airspeed sensing, modular firmware, and instrumented takeoff testing.
+- The first summer was spent learning the basics and building a complete plane by hand.
+- During the winter, I experimented with making much more of the plane on a 3D printer.
+- The second summer returned to a lighter design and added airspeed sensing, better code organization, and more takeoff testing.
+- The current build uses carbon-fiber wing spars, a more complex printed middle section, and a bolt-together design that does not need hot glue during final assembly.
 
-The aircraft has achieved liftoff, but it has not yet completed sustained controlled autonomous flight. The current development problem is maintaining directional and lateral stability as the aircraft transitions from ground steering to airborne control.
+The Summer 2026 plane briefly got off the ground, but it did not complete a controlled flight. The main problem I am working on is keeping the plane straight and level as it leaves the ground and control shifts from the nosewheel to the rudder and ailerons.
 
-## Development timeline
+## Project timeline
 
-| Generation | Dates | Primary objective | Main result | Details |
+| Build | Dates | What I was trying to do | What happened | Details |
 |---|---|---|---|---|
-| 1 — Scratch-built baseline | May–August 2025 | Learn RC aircraft, avionics, embedded control, and autonomy from the ground up | Achieved liftoff and exercised stabilization logic, but excessive weight, aft CG, and construction limitations prevented sustained flight | [Generation 1](docs/generation-1-summer-2025.md) |
-| 2 — 3D-printing experiment | Winter 2025–2026 | Learn design for additive manufacturing and determine whether a mostly printed airframe was practical | Completed a heavily printed prototype and learned the CAD-to-print workflow; the aircraft was too heavy and was not flight-tested | [Generation 2](docs/generation-2-winter-2025-2026.md) |
-| 3 — Hybrid test platform | Summer 2026–present | Apply the earlier lessons to a lighter, better-instrumented aircraft | Reached takeoff speed and briefly lifted off; telemetry isolated the ground-to-air stability problem | [Generation 3](docs/generation-3-summer-2026.md) |
+| First summer | May–August 2025 | Learn how to build an RC plane and begin working toward autonomous flight | The plane got off the ground, but excessive weight, an aft center of gravity, and construction problems prevented controlled flight | [First summer](docs/generation-1-summer-2025.md) |
+| Winter build | Winter 2025–2026 | Learn 3D printing and find out how much of the plane could be printed | I completed the plane and learned how to design printable parts, but it was too heavy to justify flight testing | [Winter build](docs/generation-2-winter-2025-2026.md) |
+| Second summer | Summer 2026 | Build a lighter plane, add an airspeed sensor, and improve the takeoff code | The plane reached takeoff speed and briefly lifted off, but lost control during the transition into flight | [Second summer](docs/generation-3-summer-2026.md) |
+| Current build | August 2026–present | Make the airframe cleaner, stronger, and easier to assemble | The airframe is built and uses carbon-fiber wing spars, a printed middle section, and bolted connections; pictures and testing still need to be done | — |
 
-## Engineering progression
+## How the plane changed
 
-| Area | Generation 1 | Generation 2 | Generation 3 |
-|---|---|---|---|
-| Manufacturing | Hand-cut foamboard and basswood | Heavily 3D-printed structure | Lightweight airframe with printed mounts and nose-gear parts |
-| Airframe challenge | Weight, aft CG, landing-gear mounting, build repeatability | Printed structure was too heavy | Cleaner construction, revised dimensions, and documented component placement |
-| Sensing | BNO055 IMU | Manufacturing-focused prototype | IMU plus pitot/airspeed sensor |
-| Firmware | Single Arduino file with a mission state machine | No flight-control test program | Modular multi-file firmware with dedicated test modes |
-| Takeoff logic | Time-based throttle and elevator ramps | Not flight-tested | Runway-heading hold and airspeed-based elevator scheduling |
-| Test maturity | Bench, SITL/HIL, taxi, and short flight attempts | Fit and manufacturing evaluation | Detailed telemetry, repeated taxi/takeoff tests, and controller tuning |
+| Area | First summer | Winter build | Second summer | Current build |
+|---|---|---|---|---|
+| Construction | Hand-cut foamboard and basswood | Large amount of 3D-printed structure | Foamboard with printed mounts and nose-gear parts | Foamboard, hollow carbon-fiber wing spars, a more complex printed middle section, and bolted connections |
+| Main problem | Too heavy, aft center of gravity, difficult landing-gear mounting, and inconsistent hand-cut parts | Printed structure was too heavy | Losing control while moving from ground steering into flight | Not tested yet |
+| Sensors | BNO055 IMU | Focused mainly on building and printing | IMU and pitot-tube airspeed sensor | Electronics and sensors still need to be fully documented |
+| Code | One Arduino sketch with a state machine | No new flight-control code | Separate files and programs for different tests | The Summer 2026 code will be carried over and changed as needed |
+| Takeoff setup | Throttle and elevator changed based on time | Not flight-tested | Starting runway heading was saved and elevator changed based on airspeed | Not tested yet |
+| Testing | Bench tests, simulations, taxi tests, and short takeoff attempts | Assembly and fit checks only | Repeated taxi and takeoff tests with detailed flight logs | Airframe is complete; ground testing still needs to begin |
 
 ## Current aircraft
 
-| Parameter | Current value |
+The newest plane keeps the lightweight construction of the Summer 2026 plane but changes how the structure goes together. The wing uses hollow carbon-fiber tubes as spars, and the middle printed section is more complex than the earlier printed parts.
+
+The major parts connect with nuts and bolts, so the plane can be completely assembled without using hot glue during final assembly. This should make the parts easier to align, remove, change, and rebuild. I still need to take pictures and record the finished dimensions, weight, center of gravity, and component locations.
+
+### Summer 2026 test-plane measurements
+
+These values are from the plane used for the Summer 2026 takeoff tests.
+
+| Measurement | Value |
 |---|---:|
-| Weight | Approximately 2.2 lb |
-| Wingspan | Approximately 40 in |
-| Wing chord | Approximately 8.5 in |
-| Wing area | Approximately 340 in² |
-| Estimated stall speed | Approximately 22–23 mph |
-| Practical rotation region | Approximately 27–30 mph |
-| Tested full elevator-schedule speed | 28 mph |
+| Weight | About 2.2 lb |
+| Wingspan | About 40 in |
+| Wing chord | About 8.5 in |
+| Wing area | About 340 in² |
+| Estimated stall speed | About 22–23 mph |
+| Expected takeoff speed | About 27–30 mph |
+| Full elevator-command speed used in testing | 28 mph |
 
-The current platform retains the Teensy, IMU, RC receiver, servo, ESC, and SD-card architecture developed during Generation 1. It adds airspeed sensing, steerable nosewheel control, runway-heading capture, airspeed-scheduled rotation, more detailed telemetry, and a more maintainable firmware layout.
+## How the controls work
 
-## System architecture
+The main signal path is:
 
-The onboard signal path is:
+1. The RC receiver reads my stick, switch, and knob inputs.
+2. The IMU measures the plane’s angle and movement.
+3. The airspeed sensor measures speed through the air.
+4. The Teensy runs the selected test or control mode.
+5. The Teensy calculates commands for the elevator, aileron, rudder, nosewheel, and motor.
+6. The SD card saves the sensor readings, calculations, settings, and output commands.
 
-1. The RC receiver supplies pilot commands, mode switches, and manual override.
-2. The IMU and airspeed sensor measure aircraft state.
-3. The Teensy runs the active test or control mode.
-4. Control laws generate bounded servo and throttle commands.
-5. The mixer sends commands to the elevator, aileron, rudder, nosewheel, and ESC.
-6. The logger records sensor data, controller state, errors, gains, and actuator outputs to the SD card.
+The first-summer code kept almost everything in one Arduino sketch. The second-summer code is divided into separate files and test programs, which makes it easier to work on one part of the plane at a time.
 
-## Current test result
+## Takeoff testing
 
-Five recent takeoff/taxi tests confirmed that the airspeed-based elevator schedule behaves as intended. The later tests reached approximately 28–35 mph and commanded the full rotation offset. The final test produced a brief liftoff followed by a rapid yaw-and-roll departure and crash.
+Five takeoff and taxi tests were completed with the Summer 2026 plane. The airspeed-based elevator command worked as intended. The code began adding up-elevator above 20 mph and reached the full elevator command at 28 mph.
 
-The data indicates that elevator scheduling is not the primary limitation. The next control problem is coordinating nosewheel, rudder, aileron, and pitch control while wheel loading decreases and aerodynamic control becomes dominant.
+During the faster tests, the plane reached roughly 28–35 mph. On the fifth test, it briefly left the ground before quickly yawing and rolling to one side and crashing.
 
-See [Testing and results](docs/testing-and-results.md) for the test-by-test summary.
+From the flight logs, the elevator schedule appears to have worked. The larger problem is keeping the plane straight and level as its weight comes off the wheels and control starts shifting from the nosewheel to the rudder and ailerons.
+
+See [Takeoff testing and results](docs/testing-and-results.md) for the test-by-test notes.
 
 ## Repository contents
 
 | Path | Contents |
 |---|---|
-| [docs](docs) | Development history and test documentation for all three generations |
-| [firmware](firmware) | Generation 1 flight-control firmware and eight Generation 3 development sketches |
-| [data](data) | Original Generation 1 sample telemetry |
-| [media](media) | Curated build and aircraft photo galleries for all three generations |
+| [docs](docs) | Notes about the first summer, winter build, second summer, and takeoff tests |
+| [firmware](firmware) | The original first-summer code and eight Arduino test programs from the second summer |
+| [data](data) | Sample flight-log data from the first plane |
+| [media](media) | Build and aircraft pictures from the first summer, winter, and second summer |
 
-The repository now includes curated photographs from all three aircraft generations and the original Generation 3 Arduino development snapshots. CAD and additional telemetry can be organized later. Existing Generation 1 files remain preserved.
+I still need to add pictures of the current plane, more flight logs, CAD screenshots, and measurements for the different parts.
 
-## Current development priorities
+## What I want to do next
 
-- Rebuild the aircraft with cleaner, repeatable airframe construction.
-- Document component dimensions, mass, orientation, and local center of gravity.
-- Use softer takeoff yaw gains of YawKp = 25 and YawKd = 3 as the next baseline.
-- Add aileron stabilization to hold the wings level through rotation.
-- Blend nosewheel and aerodynamic rudder authority during the ground-to-air transition.
-- Evaluate pitch-target control after rotation instead of relying only on a fixed elevator offset.
-- Improve airspeed validity checking and resistance to vibration-induced pressure noise.
-- Continue staged, telemetry-driven testing before attempting another full takeoff.
+- Photograph and document the current plane.
+- Record its final dimensions, weight, center of gravity, and component locations.
+- Check the carbon-fiber spars and bolted connections before testing.
+- Use yaw gains of `Kp = 25` and `Kd = 3` as the next starting point.
+- Add aileron correction to keep the wings level during takeoff.
+- Work out the transition from nosewheel steering to rudder control.
+- Test pitch control after liftoff instead of relying only on a fixed elevator command.
+- Improve the airspeed readings when vibration or low speed causes bad measurements.
+- Work back through ground and lower-speed tests before attempting another full takeoff.
 
-## Tools and technologies
+## Tools and parts
 
-SolidWorks, XFLR5, MATLAB/Simulink, Excel, Arduino IDE/C++, Teensy 4.1, Adafruit BNO055, FlySky iBus RC, SD-card logging, foamboard/basswood construction, and FDM 3D printing.
+SolidWorks, XFLR5, MATLAB/Simulink, Excel, Arduino IDE/C++, Teensy 4.1, BNO055 IMU, FlySky radio equipment, SD-card logging, foamboard, basswood, hollow carbon-fiber tubes, and 3D printing.
