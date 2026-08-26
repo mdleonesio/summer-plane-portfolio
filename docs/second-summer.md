@@ -2,7 +2,7 @@
 
 ## Summer 2026
 
-![Summer 2026 test plane](../media/generation-3-summer-2026/10-complete-aircraft-three-quarter.jpg)
+![Summer 2026 test plane](../media/second-summer/10-complete-aircraft-three-quarter.jpg)
 
 ## What I changed
 
@@ -110,7 +110,7 @@ The next version should:
 
 After these tests, I built another airframe. It keeps the lightweight approach but uses hollow carbon-fiber tubes as wing spars and a more complex printed middle section.
 
-The major parts connect with nuts and bolts, so the plane can be fully assembled without using hot glue during final assembly. The airframe is complete, but I still need to photograph it, record its weight and center of gravity, and begin ground testing.
+The major parts bolt together, so I do not need hot glue to assemble the plane. The airframe is complete, but I still need to photograph it, record its weight and center of gravity, and begin ground testing.
 
 I also want to document each major part with:
 
@@ -124,6 +124,6 @@ I also want to document each major part with:
 
 ## Files from the second summer
 
-The [second-summer photo gallery](../media/generation-3-summer-2026) shows the airframe, pitot and airspeed assembly, electronics, control linkages, landing gear, and component layout.
+The [second-summer photo gallery](../media/second-summer) shows the airframe, pitot and airspeed assembly, electronics, control linkages, landing gear, and component layout.
 
-The original [second-summer Arduino programs](../firmware/generation-3) are kept in the order they were developed. I still want to add the complete flight logs, CAD files, and more detailed component notes.
+The original [second-summer Arduino programs](../firmware/second-summer) are kept in the order they were developed. I still want to add the complete flight logs, CAD files, and more detailed component notes.

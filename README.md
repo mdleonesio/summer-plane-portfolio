@@ -2,7 +2,7 @@
 
 An ongoing personal RC plane project that I started to learn aircraft design, electronics, autopilot code, 3D printing, and flight testing.
 
-![Summer 2026 test plane](media/generation-3-summer-2026/10-complete-aircraft-three-quarter.jpg)
+![Summer 2026 test plane](media/second-summer/10-complete-aircraft-three-quarter.jpg)
 
 ## Project overview
 
@@ -24,7 +24,7 @@ The Summer 2026 plane briefly got off the ground, but it did not complete a cont
 | First summer | May–August 2025 | Learn how to build an RC plane and begin working toward autonomous flight | The plane got off the ground, but excessive weight, an aft center of gravity, and construction problems prevented controlled flight | [First summer](docs/first-summer.md) |
 | Winter build | Winter 2025–2026 | Learn 3D printing and find out how much of the plane could be printed | I completed the plane and learned how to design printable parts, but it was too heavy to justify flight testing | [Winter build](docs/winter-build.md) |
 | Second summer | Summer 2026 | Build a lighter plane, add an airspeed sensor, and improve the takeoff code | The plane reached takeoff speed and briefly lifted off, but lost control during the transition into flight | [Second summer](docs/second-summer.md) |
-| Current build | August 2026–present | Make the airframe cleaner, stronger, and easier to assemble | The airframe is built and uses carbon-fiber wing spars, a printed middle section, and bolted connections; pictures and testing still need to be done | — |
+| Current build | August 2026–present | Make the airframe cleaner, stronger, and easier to assemble | The airframe is built with carbon-fiber wing spars, a printed middle section, and bolted connections; I still need to photograph and test it | — |
 
 ## How the plane changed
 
@@ -32,16 +32,16 @@ The Summer 2026 plane briefly got off the ground, but it did not complete a cont
 |---|---|---|---|---|
 | Construction | Hand-cut foamboard and basswood | Large amount of 3D-printed structure | Foamboard with printed mounts and nose-gear parts | Foamboard, hollow carbon-fiber wing spars, a more complex printed middle section, and bolted connections |
 | Main problem | Too heavy, aft center of gravity, difficult landing-gear mounting, and inconsistent hand-cut parts | Printed structure was too heavy | Losing control while moving from ground steering into flight | Not tested yet |
-| Sensors | BNO055 IMU | Focused mainly on building and printing | IMU and pitot-tube airspeed sensor | Electronics and sensors still need to be fully documented |
-| Code | One Arduino sketch with a state machine | No new flight-control code | Separate files and programs for different tests | The Summer 2026 code will be carried over and changed as needed |
+| Sensors | BNO055 IMU | Focused mainly on building and printing | IMU and pitot-tube airspeed sensor | I still need to document the final electronics and sensor setup |
+| Code | One Arduino sketch with a state machine | No new flight-control code | Separate files and programs for different tests | I plan to carry over the Summer 2026 code and change it as needed |
 | Takeoff setup | Throttle and elevator changed based on time | Not flight-tested | Starting runway heading was saved and elevator changed based on airspeed | Not tested yet |
-| Testing | Bench tests, simulations, taxi tests, and short takeoff attempts | Assembly and fit checks only | Repeated taxi and takeoff tests with detailed flight logs | Airframe is complete; ground testing still needs to begin |
+| Testing | Bench tests, simulations, taxi tests, and short takeoff attempts | Assembly and fit checks only | Repeated taxi and takeoff tests with detailed flight logs | The airframe is complete, but I have not started ground testing |
 
 ## Current aircraft
 
 The newest plane keeps the lightweight construction of the Summer 2026 plane but changes how the structure goes together. The wing uses hollow carbon-fiber tubes as spars, and the middle printed section is more complex than the earlier printed parts.
 
-The major parts connect with nuts and bolts, so the plane can be completely assembled without using hot glue during final assembly. This should make the parts easier to align, remove, change, and rebuild. I still need to take pictures and record the finished dimensions, weight, center of gravity, and component locations.
+The major parts bolt together, so I do not need hot glue to assemble the plane. This makes the parts easier to align, remove, change, and rebuild. I still need to take pictures and record the finished dimensions, weight, center of gravity, and component locations.
 
 ### Summer 2026 test-plane measurements
 
@@ -72,7 +72,7 @@ The first-summer code kept almost everything in one Arduino sketch. The second-s
 
 ## Takeoff testing
 
-Five takeoff and taxi tests were completed with the Summer 2026 plane. The airspeed-based elevator command worked as intended. The code began adding up-elevator above 20 mph and reached the full elevator command at 28 mph.
+I completed five takeoff and taxi tests with the Summer 2026 plane. The airspeed-based elevator command worked as intended. The code began adding up-elevator above 20 mph and reached the full elevator command at 28 mph.
 
 During the faster tests, the plane reached roughly 28–35 mph. On the fifth test, it briefly left the ground before quickly yawing and rolling to one side and crashing.
 

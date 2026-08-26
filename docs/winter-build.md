@@ -2,7 +2,7 @@
 
 ## Winter 2025–2026
 
-![Winter 3D-printed plane](../media/generation-2-winter-2025-2026/01-complete-aircraft-three-quarter.jpg)
+![Winter 3D-printed plane](../media/winter-build/01-complete-aircraft-three-quarter.jpg)
 
 ## Why I built it
 
@@ -41,4 +41,4 @@ This build changed how I used the printer afterward:
 
 ## Pictures
 
-The [winter photo gallery](../media/generation-2-winter-2025-2026) shows the completed plane, printed tail and fuselage sections, landing gear, and internal electronics. I still want to add SolidWorks files and a direct weight comparison with the other planes.
+The [winter photo gallery](../media/winter-build) shows the completed plane, printed tail and fuselage sections, landing gear, and internal electronics. I still want to add SolidWorks files and a direct weight comparison with the other planes.

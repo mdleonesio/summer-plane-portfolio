@@ -1,9 +1,9 @@
-# Project photo galleries
+# Project Photos
 
-These galleries contain a curated selection from 136 original project photographs. The selections emphasize engineering progression, construction decisions, electronics integration, and the completed aircraft rather than every similar angle.
+I picked the clearest photos from each part of the project instead of keeping every similar angle here.
 
-- [Generation 1 — Summer 2025](generation-1-summer-2025)
-- [Generation 2 — Winter 2025–2026](generation-2-winter-2025-2026)
-- [Generation 3 — Summer 2026](generation-3-summer-2026)
+- [First summer — hand-built plane](first-summer)
+- [Winter build — 3D-printing experiment](winter-build)
+- [Second summer — airspeed and takeoff testing](second-summer)
 
-The older images retained at the top level of this directory support the original README, CAD, and wiring documentation. CAD screenshots will be reorganized separately later.
+The loose images in this folder came from the original project setup and support the older CAD, wiring, and build notes. I still want to add pictures of the current carbon-spar plane and organize the remaining SolidWorks images.

@@ -2,7 +2,7 @@
 
 ## May–August 2025
 
-![First-summer scratch-built aircraft](../media/generation-1-summer-2025/05-complete-aircraft-front.jpg)
+![First-summer scratch-built aircraft](../media/first-summer/05-complete-aircraft-front.jpg)
 
 ## Why I started
 
@@ -86,7 +86,7 @@ In manual mode, the receiver channels went directly to the outputs. Switching ou
 - Elevator moved from a neutral command of 90 degrees toward a maximum command of 60 degrees.
 - When measured pitch passed about 8 degrees, the elevator command was held for 1.5 seconds.
 - The code then entered climb control with a target pitch near 13 degrees.
-- After the climb time, cruise control aimed for approximately level pitch and reduced throttle to about 1500 microseconds.
+- After the climb time, cruise control aimed for level pitch and reduced throttle to about 1500 microseconds.
 - Pitch and yaw used proportional-derivative feedback with command limits.
 
 This setup mainly used time and attitude because the first plane did not have an airspeed sensor.
@@ -137,7 +137,7 @@ The biggest lesson was that the code could not make up for a plane that was too 
 
 ## Files from the first summer
 
-- [First-summer photo gallery](../media/generation-1-summer-2025)
+- [First-summer photo gallery](../media/first-summer)
 - [Original code](../firmware/src/main.ino)
 - [Code setup and channel map](../firmware/README.md)
 - [Sample flight data](../data/sample.csv)

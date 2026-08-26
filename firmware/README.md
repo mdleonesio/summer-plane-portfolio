@@ -1,25 +1,27 @@
-# Firmware
+# Code
 
-This directory keeps the code organized by project generation.
+I keep the Arduino code organized by the part of the project when I wrote it.
 
-| Generation | Code status | Location |
+| Build | What is here | Location |
 |---|---|---|
-| Generation 1 — Summer 2025 | Original single-sketch autonomous-flight program | [src/main.ino](src/main.ino) |
-| Generation 2 — Winter 2025–2026 | No flight-control code; this phase focused on learning 3D printing | — |
-| Generation 3 — Summer 2026 | Separate Arduino test programs and the integrated aircraft program | [generation-3](generation-3) |
+| First summer — 2025 | The original autonomous-flight program kept in one Arduino sketch | [src/main.ino](src/main.ino) |
+| Winter build — 2025–2026 | No new flight-control code; I was focused on learning 3D printing | — |
+| Second summer — 2026 | Separate Arduino programs for steering, airspeed, logging, takeoff testing, and the full automatic sequence | [second-summer](second-summer) |
 
-## Generation 1 hardware and build notes
+## First-summer setup
 
-Transmitter/receiver: **FlySky FS-i6X**  
-Board: **Teensy 4.1**  
-IMU: **Adafruit BNO055**  
-RC input: **IBusBM** on `Serial1`  
-Logging: **microSD card** to `log.csv`
+| Part | Setup |
+|---|---|
+| Radio | FlySky FS-i6X and receiver |
+| Board | Teensy 4.1 |
+| IMU | Adafruit BNO055 |
+| Receiver connection | IBusBM on `Serial1` |
+| Flight-data file | microSD card writing to `log.csv` |
 
-Open `firmware/src/main.ino` in the Arduino IDE, select the Teensy 4.1, and install the Servo, IBusBM, Adafruit Unified Sensor, Adafruit BNO055, and SD libraries.
+To open the first-summer program, use `firmware/src/main.ino` in the Arduino IDE, select the Teensy 4.1, and install the Servo, IBusBM, Adafruit Unified Sensor, Adafruit BNO055, and SD libraries.
 
-The mission state machine is:
+The automatic sequence is:
 
 `IDLE → THROTTLE_RAMP → ELEVATOR_RAMP → CLIMB_CONTROL → CRUISE_CONTROL`
 
-Manual override is available by switching out of autonomous mode.
+Switching out of automatic mode returns the plane to manual control.

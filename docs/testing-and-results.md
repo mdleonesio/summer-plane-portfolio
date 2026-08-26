@@ -15,7 +15,7 @@ The general order is:
 7. Rotation testing.
 8. Controlled flight testing.
 
-The first-summer plane reached short flight attempts. The winter build was checked as a construction experiment and was not flown. The second-summer plane reached repeated high-speed taxi and takeoff tests.
+The first-summer plane reached the point of short takeoff attempts. The winter build was checked as a construction experiment and was not flown. The second-summer plane reached repeated high-speed taxi and takeoff tests.
 
 ## First-summer testing
 
