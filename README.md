@@ -1,4 +1,4 @@
-# Autopilot RC Plane Development
+# Autonomous RC Aircraft
 
 Three generations of scratch-built RC aircraft used to learn airframe design, additive manufacturing, embedded electronics, flight controls, telemetry, and data-driven testing.
 
