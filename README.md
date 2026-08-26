@@ -3,6 +3,8 @@
 An ongoing personal RC plane project that I started to learn aircraft design, electronics, autopilot code, 3D printing, and flight testing.
 
 ![Summer 2026 test plane](media/second-summer/10-complete-aircraft-three-quarter.jpg)
+![Summer 2026 electronics bay](media/second-summer/05-electronics-bay.jpg)
+![Aircraft parts before final assembly](media/second-summer/07-component-layout.jpg)
 
 ## Project overview
 
