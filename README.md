@@ -21,9 +21,9 @@ The Summer 2026 plane briefly got off the ground, but it did not complete a cont
 
 | Build | Dates | What I was trying to do | What happened | Details |
 |---|---|---|---|---|
-| First summer | May–August 2025 | Learn how to build an RC plane and begin working toward autonomous flight | The plane got off the ground, but excessive weight, an aft center of gravity, and construction problems prevented controlled flight | [First summer](docs/generation-1-summer-2025.md) |
-| Winter build | Winter 2025–2026 | Learn 3D printing and find out how much of the plane could be printed | I completed the plane and learned how to design printable parts, but it was too heavy to justify flight testing | [Winter build](docs/generation-2-winter-2025-2026.md) |
-| Second summer | Summer 2026 | Build a lighter plane, add an airspeed sensor, and improve the takeoff code | The plane reached takeoff speed and briefly lifted off, but lost control during the transition into flight | [Second summer](docs/generation-3-summer-2026.md) |
+| First summer | May–August 2025 | Learn how to build an RC plane and begin working toward autonomous flight | The plane got off the ground, but excessive weight, an aft center of gravity, and construction problems prevented controlled flight | [First summer](docs/first-summer.md) |
+| Winter build | Winter 2025–2026 | Learn 3D printing and find out how much of the plane could be printed | I completed the plane and learned how to design printable parts, but it was too heavy to justify flight testing | [Winter build](docs/winter-build.md) |
+| Second summer | Summer 2026 | Build a lighter plane, add an airspeed sensor, and improve the takeoff code | The plane reached takeoff speed and briefly lifted off, but lost control during the transition into flight | [Second summer](docs/second-summer.md) |
 | Current build | August 2026–present | Make the airframe cleaner, stronger, and easier to assemble | The airframe is built and uses carbon-fiber wing spars, a printed middle section, and bolted connections; pictures and testing still need to be done | — |
 
 ## How the plane changed
