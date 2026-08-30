@@ -2,9 +2,17 @@
 
 An ongoing personal RC plane project that I started to learn aircraft design, electronics, autopilot code, 3D printing, and flight testing.
 
-![Summer 2026 test plane](media/second-summer/10-complete-aircraft-three-quarter.jpg)
-![Summer 2026 electronics bay](media/second-summer/05-electronics-bay.jpg)
-![Aircraft parts before final assembly](media/second-summer/07-component-layout.jpg)
+![Current carbon-spar RC plane](media/current-build/01-complete-aircraft-three-quarter.jpg)
+
+| Removable wings and carbon-fiber spars | Current electronics bay |
+|---|---|
+| ![Removable wing sections and carbon-fiber spars](media/current-build/04-removable-wing-sections-and-spars.jpg) | ![Electronics installed in the current plane](media/current-build/09-electronics-bay.jpg) |
+| The wing panels slide over two hollow carbon-fiber tubes. | The electronics remain accessible through the open top of the fuselage. |
+
+| Spars passing through the fuselage | Summer 2026 electronics bay |
+|---|---|
+| ![Carbon-fiber spars passing through the fuselage](media/current-build/07-spar-and-electronics-layout.jpg) | ![Summer 2026 electronics bay](media/second-summer/05-electronics-bay.jpg) |
+| The printed center section holds the spars and aligns the removable wings. | The earlier test plane carried the Teensy, IMU, receiver, airspeed sensor, and wiring used during takeoff testing. |
 
 ## Project overview
 
@@ -26,7 +34,7 @@ The Summer 2026 plane briefly got off the ground, but it did not complete a cont
 | First summer | May–August 2025 | Learn how to build an RC plane and begin working toward autonomous flight | The plane got off the ground, but excessive weight, an aft center of gravity, and construction problems prevented controlled flight | [First summer](docs/first-summer.md) |
 | Winter build | Winter 2025–2026 | Learn 3D printing and find out how much of the plane could be printed | I completed the plane and learned how to design printable parts, but it was too heavy to justify flight testing | [Winter build](docs/winter-build.md) |
 | Second summer | Summer 2026 | Build a lighter plane, add an airspeed sensor, and improve the takeoff code | The plane reached takeoff speed and briefly lifted off, but lost control during the transition into flight | [Second summer](docs/second-summer.md) |
-| Current build | August 2026–present | Make the airframe cleaner, stronger, and easier to assemble | The airframe is built with carbon-fiber wing spars, a printed middle section, and bolted connections; I still need to photograph and test it | — |
+| Current build | August 2026–present | Make the airframe cleaner, stronger, and easier to assemble | The plane is assembled with carbon-fiber wing spars, a printed middle section, and bolted connections; ground testing has not started | [Current build](docs/current-build.md) |
 
 ## How the plane changed
 
@@ -34,20 +42,22 @@ The Summer 2026 plane briefly got off the ground, but it did not complete a cont
 |---|---|---|---|---|
 | Construction | Hand-cut foamboard and basswood | Large amount of 3D-printed structure | Foamboard with printed mounts and nose-gear parts | Foamboard, hollow carbon-fiber wing spars, a more complex printed middle section, and bolted connections |
 | Main problem | Too heavy, aft center of gravity, difficult landing-gear mounting, and inconsistent hand-cut parts | Printed structure was too heavy | Losing control while moving from ground steering into flight | Not tested yet |
-| Sensors | BNO055 IMU | Focused mainly on building and printing | IMU and pitot-tube airspeed sensor | I still need to document the final electronics and sensor setup |
+| Sensors | BNO055 IMU | Focused mainly on building and printing | IMU and pitot-tube airspeed sensor | Electronics are installed, but the final setup still needs to be checked and recorded |
 | Code | One Arduino sketch with a state machine | No new flight-control code | Separate files and programs for different tests | I plan to carry over the Summer 2026 code and change it as needed |
 | Takeoff setup | Throttle and elevator changed based on time | Not flight-tested | Starting runway heading was saved and elevator changed based on airspeed | Not tested yet |
-| Testing | Bench tests, simulations, taxi tests, and short takeoff attempts | Assembly and fit checks only | Repeated taxi and takeoff tests with detailed flight logs | The airframe is complete, but I have not started ground testing |
+| Testing | Bench tests, simulations, taxi tests, and short takeoff attempts | Assembly and fit checks only | Repeated taxi and takeoff tests with detailed flight logs | The plane is assembled, but I have not started ground testing |
 
 ## Current aircraft
 
 The newest plane keeps the lightweight construction of the Summer 2026 plane but changes how the structure goes together. The wing uses hollow carbon-fiber tubes as spars, and the middle printed section is more complex than the earlier printed parts.
 
-The major parts bolt together, so I do not need hot glue to assemble the plane. This makes the parts easier to align, remove, change, and rebuild. I still need to take pictures and record the finished dimensions, weight, center of gravity, and component locations.
+The major parts bolt together, so I do not need hot glue to assemble the plane. This makes the parts easier to align, remove, change, and rebuild. The plane is assembled and photographed. I still need to record the finished dimensions, weight, center of gravity, and component locations before testing.
+
+See the [current-build notes](docs/current-build.md) and [photo gallery](media/current-build) for the new structure and electronics layout.
 
 ### Summer 2026 test-plane measurements
 
-These values are from the plane used for the Summer 2026 takeoff tests.
+These values are from the plane used for the Summer 2026 takeoff tests, not the current build.
 
 | Measurement | Value |
 |---|---:|
@@ -86,17 +96,16 @@ See [Takeoff testing and results](docs/testing-and-results.md) for the test-by-t
 
 | Path | Contents |
 |---|---|
-| [docs](docs) | Notes about the first summer, winter build, second summer, and takeoff tests |
+| [docs](docs) | Notes about each build and the takeoff tests |
 | [firmware](firmware) | The original first-summer code and eight Arduino test programs from the second summer |
 | [data](data) | Sample flight-log data from the first plane |
-| [media](media) | Build and aircraft pictures from the first summer, winter, and second summer |
+| [media](media) | Build, electronics, and aircraft pictures from each stage of the project |
 
-I still need to add pictures of the current plane, more flight logs, CAD screenshots, and measurements for the different parts.
+I still want to add more flight logs, CAD screenshots, measurements, and part details.
 
 ## What I want to do next
 
-- Photograph and document the current plane.
-- Record its final dimensions, weight, center of gravity, and component locations.
+- Record the current plane’s final dimensions, weight, center of gravity, and component locations.
 - Check the carbon-fiber spars and bolted connections before testing.
 - Use yaw gains of `Kp = 25` and `Kd = 3` as the next starting point.
 - Add aileron correction to keep the wings level during takeoff.
@@ -108,3 +117,4 @@ I still need to add pictures of the current plane, more flight logs, CAD screens
 ## Tools and parts
 
 SolidWorks, XFLR5, MATLAB/Simulink, Excel, Arduino IDE/C++, Teensy 4.1, BNO055 IMU, FlySky radio equipment, SD-card logging, foamboard, basswood, hollow carbon-fiber tubes, and 3D printing.
+

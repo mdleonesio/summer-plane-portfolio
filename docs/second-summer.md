@@ -110,7 +110,7 @@ The next version should:
 
 After these tests, I built another airframe. It keeps the lightweight approach but uses hollow carbon-fiber tubes as wing spars and a more complex printed middle section.
 
-The major parts bolt together, so I do not need hot glue to assemble the plane. The airframe is complete, but I still need to photograph it, record its weight and center of gravity, and begin ground testing.
+The major parts bolt together, so I do not need hot glue to assemble the plane. The airframe is complete and photographed, but I still need to record its weight and center of gravity and begin ground testing.\n\nThe new airframe is documented in the [current-build notes](current-build.md) and [photo gallery](../media/current-build).
 
 I also want to document each major part with:
 
